@@ -6,7 +6,6 @@ Sagittarius A*, and the idea underneath it all: *every motion depends on what yo
 
 https://yashaswyakella.github.io/earth-in-motion/
 
-
 ## Features
 
 | View | What you see |
