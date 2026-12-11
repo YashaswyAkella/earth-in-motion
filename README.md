@@ -4,7 +4,7 @@
 An interactive, offline 3D explorer of planetary orbits, the Sun's 230 km/s journey around
 Sagittarius A*, and the idea underneath it all: *every motion depends on what you measure it against.*
 
-https://yashaswyakella.github.io/earth-in-motion/
+Live here: https://yashaswyakella.github.io/earth-in-motion/
 
 ## Features
 
